@@ -1,0 +1,108 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 600px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"] {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    padding: 8px 0;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+}
+
+.role {
+    display: flex;
+    gap: 30px;
+}
+
+.student,
+.employee {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3px;
+}
+
+.role input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+}
+
+.role input[type="radio"]:checked {
+    border: 8px solid white; 
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.checkbox input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #ccc;
+    background: transparent;
+    cursor: pointer;
+}
+
+.checkbox input[type="checkbox"]:checked {
+    background-color: white;
+}
+
+button {
+    width: fit-content;
+    /* stops full width */
+    padding: 8px 20px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+     transition: 
+        background-color 0.3s cubic-bezier(0.4,0,0.2,1),
+        color 0.3s cubic-bezier(0.4,0,0.2,1),
+        border 0.3s cubic-bezier(0.4,0,0.2,1),
+        transform 0.2s cubic-bezier(0.4,0,0.2,1);
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+   button:hover {
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    transform: scale(1.05) rotate(-2deg);
+}
+}
